@@ -1,0 +1,4 @@
+com/example/products/ProductsApiApplication.class
+com/example/products/service/ProductService.class
+com/example/products/model/Product.class
+com/example/products/controller/ProductController.class
